@@ -16,7 +16,8 @@ Every launch then checks this repository and brings the mods up to date.
 
 ## Contents
 
-- Create 6.0.10 and 19 light Create add-ons
+- Create 6.0.10 and 31 light Create add-ons, including Steam 'n' Rails (1.21.1 port)
+- Xaero's Minimap
 - Performance: Sodium 0.6.13 (pinned), Sodium Extra, ModernFix, FerriteCore, EntityCulling, ImmediatelyFast, Dynamic FPS
 - JEI recipe viewer
 
