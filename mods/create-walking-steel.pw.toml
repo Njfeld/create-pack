@@ -1,0 +1,13 @@
+name = "Create : Walking steel"
+filename = "create_walking_steel-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YDfSQUPe/versions/yGMiYxKE/create_walking_steel-2.0.0.jar"
+hash-format = "sha512"
+hash = "a7283d284aa4cafa5063e2c9dacc2545b9bf1d3fc3888fc978ab6e036f98b90591a2da6bbfe85dee59193f4807a6714f91df54c45be8efad20091bc929d1d5ec"
+
+[update]
+[update.modrinth]
+mod-id = "YDfSQUPe"
+version = "yGMiYxKE"

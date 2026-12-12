@@ -17,8 +17,9 @@ Every launch then checks this repository and brings the mods up to date.
 ## Contents
 
 - Create 6.0.10 and 31 light Create add-ons, including Steam 'n' Rails (1.21.1 port)
+- Create Aeronautics 1.3.3 (airships, planes, cars; bundles Simulated and Offroad), Sable 2.0.6 (physics) and Create: Walking Steel 2.0.0 (mechanical walking legs)
 - Xaero's Minimap
-- Performance: Sodium 0.6.13 (pinned), Sodium Extra, ModernFix, FerriteCore, EntityCulling, ImmediatelyFast, Dynamic FPS
+- Performance: Sodium 0.8.13 (pinned; Sable needs 0.8.12 or newer, and 0.8.14 or newer refuses Sable's bundled Veil), Sodium Extra 0.9.5 (pinned), ModernFix, FerriteCore, EntityCulling, ImmediatelyFast, Dynamic FPS
 - JEI recipe viewer
 
 All mods are downloaded from Modrinth and belong to their authors.
