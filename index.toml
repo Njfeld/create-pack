@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/aero-ship-buoyancy.pw.toml"
+hash = "ed0f9f10d6b02f6cdce413d62ec2fd9846b4272f72f2c0594e212f0d0d88e239"
+metafile = true
+
+[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true

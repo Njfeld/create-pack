@@ -1,0 +1,13 @@
+name = "Aero Ship Buoyancy"
+filename = "aero_ship_buoyancy-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XCALektU/versions/1sO81ram/aero_ship_buoyancy-1.4.0.jar"
+hash-format = "sha512"
+hash = "1bece65e7fe9bcb60d5fe87f65c2d97c803ebd7542933c575cc6471bd15fda22daa7b77eeaadf02e041371996d12fa1bae1c518943f50550a3bd66d49f1e0ce6"
+
+[update]
+[update.modrinth]
+mod-id = "XCALektU"
+version = "1sO81ram"
