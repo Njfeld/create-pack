@@ -1,12 +1,12 @@
 name = "Create 1.21.1"
 author = "Dezy1"
-version = "1.2.0"
+version = "1.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "57c3c60684525ae653d7738c43292b57f8cee7ddea83e7914a4d74d8753e3d5d"
+hash = "d91795a7dbad3ef140dbd8ffc79049868ed311b64212e5b2d825fd05838d54c4"
 
 [versions]
 minecraft = "1.21.1"
