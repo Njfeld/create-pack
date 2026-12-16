@@ -21,5 +21,6 @@ Every launch then checks this repository and brings the mods up to date.
 - Xaero's Minimap
 - Performance: Sodium 0.8.13 (pinned; Sable needs 0.8.12 or newer, and 0.8.14 or newer refuses Sable's bundled Veil), Sodium Extra 0.9.5 (pinned), ModernFix, FerriteCore, EntityCulling, ImmediatelyFast, Dynamic FPS
 - JEI recipe viewer
+- WorldEdit 7.3.8 (select two corners and clear or fill an area; water-clearing and building commands)
 
 All mods are downloaded from Modrinth and belong to their authors.
